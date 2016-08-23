@@ -1,0 +1,1 @@
+**mini.css** is a minimal, responsive, web-first framework that allows you to build very lightweight pages with minimal effort. It is built using SCSS, is fully customizable and hopes to allow designers and developers build the webpages they want. The framework is licenses under the MIT license. Contributions and feedback are always welcome.
