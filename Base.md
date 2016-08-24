@@ -21,3 +21,4 @@ In order to modify the base of **mini.css**, you should check the [_variables.sc
 ## Remarks
 
 - More variables could be used to further stylize various elements. However, as the framework tries to be minimal, some styles have been merged to produce smaller stylesheets, thus minimizing the size but somewhat restricting the users when styling certain elements.
+- Responsiveness for images is also part of the base styling. This is in line with the mobile-first philosophy of the framework and can be changed manually.
