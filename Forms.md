@@ -24,7 +24,7 @@ To customize your form styling, use the **mixin** provided in the [_form.scss](h
 		$frm-aligned-name, 
 		$frm-aligned-label-width)
 
-##Variables
+##Parameters
 
 - $frm-name                  :	The class name of the form.
 - $frm-border                :	The border of the form elements.
