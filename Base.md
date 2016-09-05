@@ -2,7 +2,7 @@ The base of the **mini.css** framework is based on [normalize.css](https://necol
 
 ## How to modify
 
-In order to modify the base of **mini.css**, you should check the [_variables.scss](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_variables.scss) file for a list of all the variables that affect the framework's base. These include colors, fonts, border styles, margins, padding, as well as multipliers for headers and other elements.
+In order to modify the base of **mini.css**, you should check the [flavor.scss](https://github.com/Chalarangelo/mini.css/blob/master/scss/flavor.scss) file for a list of all the variables that affect the framework's base (as well as other modules for a quick flavor build). These include colors, fonts, border styles, margins, padding, as well as multipliers for headers and other elements.
 
 ## Variables
 
