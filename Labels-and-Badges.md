@@ -49,3 +49,8 @@ To add a new custom style class, use the `make-lbl-style` **mixin**.
 **Notes:**
 
 - [1] : The value of $lbl-name must be the same as the value specified when using `make-lbl`, otherwise the specified style will not work correctly.
+
+## Remarks
+
+- There are no styles provided for `:hover`, `:active` or `:focus`, users can add these on their own.
+- There is neither custom styling to fit different parent containers (colored buttons etc) nor specific styles to play well with hyperlinks, in order to keep this module as small as possible. These can be manually added. 
