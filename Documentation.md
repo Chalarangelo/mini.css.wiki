@@ -12,26 +12,26 @@ Below is a complete list of modules with descriptions, approximate sizes (gzippe
 
 | Module|Contents|Links|Size|
 |----------|-------------|------|------:|
-| Base | normalize.css & basic typography |code / wiki | 1200 bytes|
-| Button | button styles   |code / wiki| 430 bytes|
-| Form | form styles |code / wiki| 520 bytes |
-| Grid | grid system |code / wiki| 450 bytes |
-| Nav | navigation bar and components | code / wiki| 530 bytes |
-| Table | table styles | code / wiki| 250 bytes |
-| Utility| utility and helper classes | code / wiki| 450 bytes |
+| Base | normalize.css & basic typography |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_base.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Base) | 1200 bytes|
+| Button | button styles   |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_button.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Buttons)| 430 bytes|
+| Form | form styles |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_form.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Forms)| 520 bytes |
+| Grid | grid system |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_grid.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Grid)| 450 bytes |
+| Nav | navigation bar and components | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_nav.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Navigation)| 530 bytes |
+| Table | table styles | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_table.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Tables)| 250 bytes |
+| Utility| utility and helper classes | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_utility.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Utilities-and-helper-classes)| 450 bytes |
 
 ### Extra modules:
 
 | Module|Contents|Links|Size|
 |----------|-------------|------|------:|
-| Label | label and badge styles |code / wiki | 210 bytes|
-| Tab | tabbed navigation   |code / wiki| 350 bytes|
-| Modal| modal dialog prompts |code / wiki| 300 bytes |
-| Dropdown| dropdown menu for navigation bar |code / wiki| 160 bytes |
-| Collapse| collapse and accordion components | code / wiki| 290 bytes |
-| Progress| progress bar styles | code / wiki| 200 bytes |
-| Carousel | image slideshow component | code / wiki | 390 bytes |
-| Utility| utility and experimental classes | code / wiki| 920 bytes |
+| Label | label and badge styles |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_label.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Labels-and-Badges) | 210 bytes|
+| Tab | tabbed navigation   |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_tab.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Tabs)| 350 bytes|
+| Modal| modal dialog prompts |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_modal.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Modals)| 300 bytes |
+| Dropdown| dropdown menu for navigation bar |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_dropdown.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Navigation:-Dropdown)| 160 bytes |
+| Collapse| collapse and accordion components | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_collapse.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Collapse)| 290 bytes |
+| Progress| progress bar styles | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_progress.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Progress-Bars)| 200 bytes |
+| Carousel | image slideshow component | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_carousel.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Carousel) | 390 bytes |
+| Utility| utility and experimental classes | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_utility.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Extra-utilities-and-experimental-classes)| 920 bytes |
 
 ## Tweaking existing mixins
 
