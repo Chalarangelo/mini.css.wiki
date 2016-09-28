@@ -26,7 +26,7 @@ Below is a complete list of modules with descriptions, approximate sizes (gzippe
 |----------|-------------|------|------:|
 | Label | label and badge styles |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_label.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Labels-and-Badges) | 210 bytes|
 | Tab | tabbed navigation   |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_tab.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Tabs)| 350 bytes|
-| Modal| modal dialog prompts |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_modal.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Modals)| 300 bytes |
+| Modal| modal dialog prompts |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_modal.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Modals)| 310 bytes |
 | Dropdown| dropdown menu for navigation bar |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_dropdown.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Navigation:-Dropdown)| 160 bytes |
 | Collapse| collapse and accordion components | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_collapse.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Collapse)| 290 bytes |
 | Progress| progress bar styles | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini-extra/_progress.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Progress-Bars)| 200 bytes |
