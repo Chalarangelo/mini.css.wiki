@@ -13,7 +13,7 @@
   * [Modals](https://github.com/Chalarangelo/mini.css/wiki/Modals)
   * [Navigation > Dropdown](https://github.com/Chalarangelo/mini.css/wiki/Navigation:-Dropdown)
   * [Collapse](https://github.com/Chalarangelo/mini.css/wiki/Collapse)
-  * [Progess Bars](https://github.com/Chalarangelo/mini.css/wiki/Progress-Bars)
+  * [Progress Bars](https://github.com/Chalarangelo/mini.css/wiki/Progress-Bars)
   * [Spinners](https://github.com/Chalarangelo/mini.css/wiki/Spinners)
   * [Carousel](https://github.com/Chalarangelo/mini.css/wiki/Carousel)
   * [Utilities & Experimental Classes](https://github.com/Chalarangelo/mini.css/wiki/Extra-utilities-and-experimental-classes)
