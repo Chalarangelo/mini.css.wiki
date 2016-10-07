@@ -18,7 +18,7 @@ Below is a complete list of modules with descriptions, approximate sizes (gzippe
 | Grid | grid system |[code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_grid.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Grid)| 450 bytes |
 | Nav | navigation bar and components | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_nav.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Navigation)| 530 bytes |
 | Table | table styles | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_table.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Tables)| 250 bytes |
-| Utility| utility and helper classes | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_utility.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Utilities-and-helper-classes)| 450 bytes |
+| Utility| utility and helper classes | [code](https://github.com/Chalarangelo/mini.css/blob/master/scss/mini/_utility.scss) / [wiki](https://github.com/Chalarangelo/mini.css/wiki/Utilities-and-helper-classes)| 480 bytes |
 
 ### Extra modules:
 
